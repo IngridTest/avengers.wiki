@@ -6,4 +6,4 @@
 
 
 ### Para mayor información
-Página de Contacto
+[Página de Contacto](Contact)

@@ -1,0 +1,12 @@
+### Pasos a seguir
+
+1. Clonar proyecto
+2. Instalar dependencias
+
+```
+npm install
+o
+yarn install
+```
+
+3. Ejeuctar `npm start`
